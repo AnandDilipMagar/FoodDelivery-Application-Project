@@ -1,0 +1,112 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fff8f0, #ffe6cc);
+    padding: 40px;
+    margin: 0;
+}
+
+.checkout-container {
+    max-width: 520px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    -webkit-text-fill-color: transparent;
+}
+
+p {
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* Radio button options styled as pill buttons */
+label {
+    display: block;
+    background: #fff3e0;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 2px solid #ffb84d;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #ff6600;
+}
+
+label:hover {
+    background: #ffe0b3;
+    border-color: #ff9900;
+}
+
+/* Input fields */
+input[type="text"], 
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input[type="text"]:focus, 
+input[type="password"]:focus {
+    border-color: #ff6600;
+    outline: none;
+    box-shadow: 0 0 6px rgba(255,102,0,0.4);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #ff6600, #ffcc00);
+    color: #fff;
+    text-align: center;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.back-btn {
+    background: #999;
+    margin-top: 10px;
+}
+
+.back-btn:hover {
+    background: #666;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

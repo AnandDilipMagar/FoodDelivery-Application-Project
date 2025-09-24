@@ -1,0 +1,28 @@
+.success-container {
+    text-align: center;
+    margin-top: 100px;
+    font-family: Arial, sans-serif;
+}
+
+.success-container h2 {
+    color: green;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.success-container p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 20px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
